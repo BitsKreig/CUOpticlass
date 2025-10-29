@@ -1,0 +1,1 @@
+{"classrooms": 1, "batches": 3, "subjects": [{"name": "ab", "credits": 2}, {"name": "bc", "credits": 1}, {"name": "cd", "credits": 4}], "newSubject": "", "department": "Computer Science", "semester": 3, "classesPerWeek": 5, "maxLeaves": 0, "numSubjects": 3}
